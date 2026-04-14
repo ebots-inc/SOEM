@@ -107,7 +107,6 @@ install(FILES
   ${OSHW_HEADERS}
   DESTINATION ${SOEM_INCLUDE_INSTALL_DIR})
 
-message("${SOEM_INCLUDE_INSTALL_DIR}")
 # if(BUILD_TESTS) 
   add_subdirectory(test/simple_ng)
   add_subdirectory(test/linux/slaveinfo)
